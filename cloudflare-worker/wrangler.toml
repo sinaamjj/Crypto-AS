@@ -1,0 +1,20 @@
+name = "trading-signal-worker"
+main = "src/entry.py"
+compatibility_flags = ["python_workers"]
+compatibility_date = "2024-03-20"
+
+# D1 Database binding (to be configured after database creation)
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "trading-signal-db"
+# database_id = "your-database-id-here"
+
+[vars]
+ENVIRONMENT = "production"
+API_VERSION = "v1"
+
+# Environment variables for external APIs
+# TELEGRAM_BOT_TOKEN = "your-telegram-bot-token"
+# KUCOIN_API_KEY = "your-kucoin-api-key"
+# HYPURRSCAN_API_KEY = "your-hypurrscan-api-key"
+
